@@ -1,0 +1,10 @@
+.btn-moradito {
+    background-color: blueviolet;
+    color: aliceblue;
+    box-shadow: 3px 3px 10px rgba(128, 128, 128, 1);
+}
+
+.btn-moradito:hover {
+    background-color: rgb(120, 38, 197);
+    color: aliceblue;
+}
